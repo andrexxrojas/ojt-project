@@ -1,0 +1,12 @@
+.main-container {
+    margin-top: 55px;
+    padding: 30px;
+}
+
+.main-container--open {
+    margin-left: var(--sidenav-max-width);
+}
+
+.main-container--closed {
+    margin-left: var(--sidenav-closed-width);
+}
